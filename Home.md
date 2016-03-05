@@ -1,1 +1,1 @@
-Welcome to the emspect wiki!
+# See [[Funny Examples]]!
